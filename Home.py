@@ -1,4 +1,4 @@
-"""Campus Fuel: home, setup and the recording checklist."""
+
 import streamlit as st
 
 import config
@@ -70,18 +70,8 @@ with right:
         st.caption("The token stays in data/swiggy_auth.json on this machine. Never share or commit it.")
 
 st.divider()
-st.subheader("Recording checklist")
-st.markdown("""
-1. **Reset the demo data** below, then open the **Ops dashboard** in one browser window and the **Student view** in another.
-2. Ops: create a window (for example N = 20, cutoff 30 minutes). Student: choose a restaurant and item, then **register intent**. Nothing is charged.
-3. Ops: add **simulated students** until the counter reaches N. Say out loud in the video that these are simulated.
-4. The window **unlocks**. Student: build the cart, review the payment options, approve, and place the order.
-5. Show the **tool-call panel** (it lists every Swiggy MCP call), then the **handover pass**. Verify it on the Handover desk.
-6. Show both failure paths: **fast-forward the cutoff** on a second window (threshold missed) and **pause** a window (restaurant closed).
-7. Optional: the **Group table** page for the Dineout occasion, and the **Economics** page for the numbers.
-""")
-st.info("Live mode with **Dry run** switched on stops before any real order. For the one real order in your video, "
-        "turn Dry run off, use a cheap item under Rs 1,000, and be ready to collect it. Swiggy MCP has no cancel tool.")
+
+
 
 st.divider()
 with st.expander("Reset demo data"):
